@@ -55,7 +55,7 @@
 		bg-green-600 px-5 py-3.5 text-base font-semibold text-white shadow-lg
 		transition-[transform,background-color] duration-[160ms] hover:-translate-y-0.5 hover:bg-green-700"
 	onclick={toggle}
-	aria-label="Open demo chat"
+	aria-label="Need a hand? Open demo chat"
 	aria-expanded={open}
 >
 	{#if open}<X size={20} strokeWidth={2} />{:else}<MessagesSquare size={20} strokeWidth={2} />Need a

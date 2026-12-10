@@ -26,7 +26,7 @@
 			</div>
 
 			<div>
-				<h4 class="font-display mb-3.5 text-base font-semibold text-white">Explore</h4>
+				<h2 class="font-display mb-3.5 text-base font-semibold text-white">Explore</h2>
 				<ul class="flex flex-col gap-2.5 text-[0.92rem]">
 					{#each navLinks as { href, label } (href)}
 						<li><a {href} class="text-[#c9c0ad] no-underline hover:text-white">{label}</a></li>
@@ -40,7 +40,7 @@
 			</div>
 
 			<div>
-				<h4 class="font-display mb-3.5 text-base font-semibold text-white">Visit us</h4>
+				<h2 class="font-display mb-3.5 text-base font-semibold text-white">Visit us</h2>
 				<ul class="flex flex-col gap-2.5 text-[0.92rem]">
 					<li>{practice.street}</li>
 					<li>{practice.city}</li>
@@ -54,11 +54,11 @@
 			</div>
 
 			<div>
-				<h4 class="font-display mb-3.5 text-base font-semibold text-white">Hours</h4>
+				<h2 class="font-display mb-3.5 text-base font-semibold text-white">Hours</h2>
 				<ul class="flex flex-col gap-2.5 text-[0.92rem]">
 					{#each practice.hours as [days, time] (days)}
 						<li class="flex justify-between">
-							<span>{days}</span><span class={time === 'Closed' ? 'text-[#8c836f]' : ''}>{time}</span>
+							<span>{days}</span><span class={time === 'Closed' ? 'text-[#b8af9b]' : ''}>{time}</span>
 						</li>
 					{/each}
 					<li class="mt-2.5">
@@ -72,7 +72,7 @@
 		</div>
 
 		<div
-			class="flex flex-wrap items-center justify-between gap-2.5 pt-[22px] text-[0.82rem] text-[#8c836f]"
+			class="flex flex-wrap items-center justify-between gap-2.5 pt-[22px] text-[0.82rem] text-[#b8af9b]"
 		>
 			<span>© {new Date().getFullYear()} {practice.name} · {practice.dentist}</span>
 			<span class="flex gap-[18px]">

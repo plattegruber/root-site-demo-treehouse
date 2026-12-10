@@ -42,7 +42,7 @@
 
 		<!-- Wide cinematic welcome-video screen with Pip + stickers -->
 		<div use:reveal class="stage relative mx-auto mb-[60px] mt-[78px] max-w-[1000px] max-[860px]:mt-16">
-			<button class="screen group relative block w-full" aria-label="Play the welcome video — Meet Dr. Priya & Pip">
+			<button class="screen group relative block w-full" aria-label="Play the welcome video: Meet Dr. Priya & Pip · 1:12">
 				<img
 					src="/images/hero-welcome.jpg"
 					alt="Dr. Priya showing a dental mirror to a smiling young patient in the treatment chair"

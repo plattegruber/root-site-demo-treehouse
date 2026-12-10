@@ -44,7 +44,7 @@
 
 	const variants = {
 		primary:
-			'bg-coral-500 text-white shadow-cta hover:bg-coral-600 hover:not-disabled:-translate-y-px active:bg-coral-600 active:scale-[.97]',
+			'bg-coral-600 text-white shadow-cta hover:bg-coral-700 hover:not-disabled:-translate-y-px active:bg-coral-700 active:scale-[.97]',
 		secondary:
 			'bg-surface text-green-700 border-2 border-green-500 hover:bg-green-50 hover:not-disabled:-translate-y-px active:scale-[.97]',
 		ghost: 'bg-transparent text-green-700 px-2 hover:text-coral-600'
