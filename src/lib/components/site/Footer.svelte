@@ -18,6 +18,10 @@
 					A Brookside pediatric dentist built for brave first-timers and kids who've had a rough
 					visit before. We move at your kid's pace.
 				</p>
+				<p class="mb-[18px] max-w-[26em] text-[0.92rem] leading-relaxed text-[#b8af9b]">
+					We take most major insurance and offer interest-free payment plans.
+					<a href="/for-parents" class="text-[#c9c0ad] underline hover:text-white">Insurance and costs</a>
+				</p>
 				<Button href="/book">Book your kid's first visit</Button>
 			</div>
 

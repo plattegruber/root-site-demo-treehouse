@@ -1,0 +1,11 @@
+# Security headers on every response (Cloudflare Workers static assets
+# honour this file from the assets directory). Same set as root.site; the
+# demo is static with no inline-script hashes, so the Content-Security-
+# Policy here carries only frame-ancestors.
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  Content-Security-Policy: frame-ancestors 'none'
